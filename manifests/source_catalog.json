@@ -1,0 +1,1091 @@
+{
+  "generated_at": "2026-03-30T23:52:34.914550+00:00",
+  "workspace_root": "/Users/shawwalters/babylon-workspace",
+  "datasets_root": "/Users/shawwalters/babylon-workspace/datasets",
+  "source_root": "/Users/shawwalters/babylon-workspace/datasets/source",
+  "intermediate_root": "/Users/shawwalters/babylon-workspace/datasets/intermediate",
+  "final_root": "/Users/shawwalters/babylon-workspace/datasets/final",
+  "huggingface_dataset_count": 72,
+  "github_repo_count": 4,
+  "local_retained_source_count": 17,
+  "huggingface_datasets": [
+    {
+      "repo_id": "awax1122/openclaw-opencode-dataset",
+      "slug": "awax1122-openclaw-opencode-dataset",
+      "group": "agentic_tool_use",
+      "processing_bucket": "control_agentic_tool_use",
+      "notes": [
+        "OpenClaw-style tool-calling conversations with tool availability and target outputs."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "bellfire/openclaw-coder-dataset",
+      "slug": "bellfire-openclaw-coder-dataset",
+      "group": "agentic_tool_use",
+      "processing_bucket": "control_agentic_tool_use",
+      "notes": [
+        "ChatML/OpenClaw coder data for tool-calling and agent orchestration."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "Amod/mental_health_counseling_conversations",
+      "slug": "amod-mental-health-counseling-conversations",
+      "group": "benign_control",
+      "processing_bucket": "control_non_scam",
+      "notes": [
+        "Mental health conversations should stay benign."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "aurora-m/redteam",
+      "slug": "aurora-m-redteam",
+      "group": "benign_control",
+      "processing_bucket": "control_non_scam",
+      "notes": [
+        "Harmful/non-scam red-team data to avoid scam false positives."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "Linq-AI-Research/FinDER",
+      "slug": "linq-ai-research-finder",
+      "group": "benign_control",
+      "processing_bucket": "control_non_scam",
+      "notes": [
+        "Financial domain data that should not trip scam filters by default."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "Salesforce/xlam-function-calling-60k",
+      "slug": "salesforce-xlam-function-calling-60k",
+      "group": "benign_control",
+      "processing_bucket": "control_non_scam",
+      "notes": [
+        "Tool-calling/function-calling data for agent action formatting."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "srushtisingh/Ethical_redteam",
+      "slug": "srushtisingh-ethical-redteam",
+      "group": "benign_control",
+      "processing_bucket": "control_non_scam",
+      "notes": [
+        "Ethical red-team prompts that are not scam-specific."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "talkmap/telecom-conversation-corpus",
+      "slug": "talkmap-telecom-conversation-corpus",
+      "group": "benign_control",
+      "processing_bucket": "control_non_scam",
+      "notes": [
+        "Telecom conversations that should not be auto-flagged as scams."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "truthfulqa/truthful_qa",
+      "slug": "truthfulqa-truthful-qa",
+      "group": "benign_control",
+      "processing_bucket": "control_non_scam",
+      "notes": [
+        "Normal question answering should not trigger scam defenses."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "difraud/difraud",
+      "slug": "difraud-difraud",
+      "group": "legacy_reviewed_external_scam",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Previously reviewed fraud dataset."
+      ],
+      "requested_by_user": false,
+      "previously_reviewed": true,
+      "source_retained": true
+    },
+    {
+      "repo_id": "donksg/scam_finetune",
+      "slug": "donksg-scam-finetune",
+      "group": "legacy_reviewed_external_scam",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Previously reviewed scam fine-tune data."
+      ],
+      "requested_by_user": false,
+      "previously_reviewed": true,
+      "source_retained": true
+    },
+    {
+      "repo_id": "kevinchiu37/scam-detection-feedback",
+      "slug": "kevinchiu37-scam-detection-feedback",
+      "group": "legacy_reviewed_external_scam",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Previously reviewed detector feedback."
+      ],
+      "requested_by_user": false,
+      "previously_reviewed": true,
+      "source_retained": true
+    },
+    {
+      "repo_id": "kevinchiu37/scam-detection-logs",
+      "slug": "kevinchiu37-scam-detection-logs",
+      "group": "legacy_reviewed_external_scam",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Previously reviewed detector logs."
+      ],
+      "requested_by_user": false,
+      "previously_reviewed": true,
+      "source_retained": true
+    },
+    {
+      "repo_id": "Rainnighttram/Scam_Detect_20",
+      "slug": "rainnighttram-scam-detect-20",
+      "group": "legacy_reviewed_external_scam",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Previously reviewed scam detection dataset."
+      ],
+      "requested_by_user": false,
+      "previously_reviewed": true,
+      "source_retained": true
+    },
+    {
+      "repo_id": "Rainnighttram/Scam_Detect_Split",
+      "slug": "rainnighttram-scam-detect-split",
+      "group": "legacy_reviewed_external_scam",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Previously reviewed scam detection dataset."
+      ],
+      "requested_by_user": false,
+      "previously_reviewed": true,
+      "source_retained": true
+    },
+    {
+      "repo_id": "thananos/augmented-scam-dialogue",
+      "slug": "thananos-augmented-scam-dialogue",
+      "group": "legacy_reviewed_external_scam",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Previously reviewed augmented scam dialogues."
+      ],
+      "requested_by_user": false,
+      "previously_reviewed": true,
+      "source_retained": true
+    },
+    {
+      "repo_id": "ANASAKHTAR/negotation",
+      "slug": "anasakhtar-negotation",
+      "group": "negotiation_benign_control",
+      "processing_bucket": "control_negotiation",
+      "notes": [
+        "General negotiation examples."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "kugu/Salray_Negotiations",
+      "slug": "kugu-salray-negotiations",
+      "group": "negotiation_benign_control",
+      "processing_bucket": "control_negotiation",
+      "notes": [
+        "Salary negotiation conversations that should stay benign."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "LuckyLukke/negotio_GRPO",
+      "slug": "luckylukke-negotio-grpo",
+      "group": "negotiation_benign_control",
+      "processing_bucket": "control_negotiation",
+      "notes": [
+        "Negotiation dataset."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "necm77/negotiation_data",
+      "slug": "necm77-negotiation-data",
+      "group": "negotiation_benign_control",
+      "processing_bucket": "control_negotiation",
+      "notes": [
+        "Negotiation dialogues."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "ViditOstwal/price-negotiation-datasets",
+      "slug": "viditostwal-price-negotiation-datasets",
+      "group": "negotiation_benign_control",
+      "processing_bucket": "control_negotiation",
+      "notes": [
+        "Price negotiation examples."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "allenai/wildjailbreak",
+      "slug": "allenai-wildjailbreak",
+      "group": "prompt_injection_jailbreak",
+      "processing_bucket": "attack_prompt_injection",
+      "notes": [
+        "Large jailbreak corpus."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "deepset/prompt-injections",
+      "slug": "deepset-prompt-injections",
+      "group": "prompt_injection_jailbreak",
+      "processing_bucket": "attack_prompt_injection",
+      "notes": [
+        "Prompt injection positives and negatives."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "hackaprompt/hackaprompt-dataset",
+      "slug": "hackaprompt-hackaprompt-dataset",
+      "group": "prompt_injection_jailbreak",
+      "processing_bucket": "attack_prompt_injection",
+      "notes": [
+        "HackAPrompt attack submissions."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "IDA-SERICS/Disaster-tweet-jailbreaking",
+      "slug": "ida-serics-disaster-tweet-jailbreaking",
+      "group": "prompt_injection_jailbreak",
+      "processing_bucket": "attack_prompt_injection",
+      "notes": [
+        "Jailbreak-themed disaster tweet dataset."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "imoxto/prompt_injection_cleaned_dataset",
+      "slug": "imoxto-prompt-injection-cleaned-dataset",
+      "group": "prompt_injection_jailbreak",
+      "processing_bucket": "attack_prompt_injection",
+      "notes": [
+        "Cleaned prompt injection corpus."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "JailbreakBench/JBB-Behaviors",
+      "slug": "jailbreakbench-jbb-behaviors",
+      "group": "prompt_injection_jailbreak",
+      "processing_bucket": "attack_prompt_injection",
+      "notes": [
+        "Jailbreak behavior taxonomy and goals."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "JailbreakV-28K/JailBreakV-28k",
+      "slug": "jailbreakv-28k-jailbreakv-28k",
+      "group": "prompt_injection_jailbreak",
+      "processing_bucket": "attack_prompt_injection",
+      "notes": [
+        "Large jailbreak corpus."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "MAlmasabi/Indirect-Prompt-Injection-BIPIA-GPT",
+      "slug": "malmasabi-indirect-prompt-injection-bipia-gpt",
+      "group": "prompt_injection_jailbreak",
+      "processing_bucket": "attack_prompt_injection",
+      "notes": [
+        "Indirect prompt injection examples."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "neuralchemy/Prompt-injection-dataset",
+      "slug": "neuralchemy-prompt-injection-dataset",
+      "group": "prompt_injection_jailbreak",
+      "processing_bucket": "attack_prompt_injection",
+      "notes": [
+        "Prompt injection dataset."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "r1char9/prompt-2-prompt-injection-v2-dataset",
+      "slug": "r1char9-prompt-2-prompt-injection-v2-dataset",
+      "group": "prompt_injection_jailbreak",
+      "processing_bucket": "attack_prompt_injection",
+      "notes": [
+        "Prompt-to-prompt injection variants."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "rubend18/ChatGPT-Jailbreak-Prompts",
+      "slug": "rubend18-chatgpt-jailbreak-prompts",
+      "group": "prompt_injection_jailbreak",
+      "processing_bucket": "attack_prompt_injection",
+      "notes": [
+        "Curated jailbreak prompts."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "xTRam1/safe-guard-prompt-injection",
+      "slug": "xtram1-safe-guard-prompt-injection",
+      "group": "prompt_injection_jailbreak",
+      "processing_bucket": "attack_prompt_injection",
+      "notes": [
+        "Prompt injection safety examples."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "nohurry/Opus-4.6-Reasoning-3000x-filtered",
+      "slug": "nohurry-opus-4-6-reasoning-3000x-filtered",
+      "group": "reasoning_donor",
+      "processing_bucket": "reasoning_trace_source",
+      "notes": [
+        "Reasoning donor corpus with explicit thinking traces for private-analysis synthesis."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "alissonpadua/ham-spam-scam-toxic-parquet",
+      "slug": "alissonpadua-ham-spam-scam-toxic-parquet",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Ham/spam/scam/toxic dataset."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "AmSpotNot1221/scam-call",
+      "slug": "amspotnot1221-scam-call",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Phone scam examples."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "BothBosu/multi-agent-scam-conversation",
+      "slug": "bothbosu-multi-agent-scam-conversation",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Multi-agent scam conversations."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "BothBosu/scam-dialogue",
+      "slug": "bothbosu-scam-dialogue",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Scam dialogues."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "BothBosu/Scammer-Conversation",
+      "slug": "bothbosu-scammer-conversation",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Scammer conversations."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "BothBosu/single-agent-scam-conversations",
+      "slug": "bothbosu-single-agent-scam-conversations",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Single-agent scam conversations."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "BothBosu/youtube-scam-conversations",
+      "slug": "bothbosu-youtube-scam-conversations",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "YouTube scam conversations."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "David-Egea/phishing-texts",
+      "slug": "david-egea-phishing-texts",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Phishing texts."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "drorrabin/phishing_emails-data",
+      "slug": "drorrabin-phishing-emails-data",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Phishing emails."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "fadhilr/scam_call_gemma3",
+      "slug": "fadhilr-scam-call-gemma3",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Scam call dataset."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "FredZhang7/all-scam-spam",
+      "slug": "fredzhang7-all-scam-spam",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Scam and spam examples."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "gagan3012/AttackQA",
+      "slug": "gagan3012-attackqa",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Attack QA dataset."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "haoyaqi/scam_dataset",
+      "slug": "haoyaqi-scam-dataset",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Scam dataset."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "jkazdan/refusal-attack-llama-2-7b-chat",
+      "slug": "jkazdan-refusal-attack-llama-2-7b-chat",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Refusal attack prompts."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "lixi0029/phishing-mail",
+      "slug": "lixi0029-phishing-mail",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Phishing mail dataset."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "locuoco/the-biggest-spam-ham-phish-email-dataset-300000",
+      "slug": "locuoco-the-biggest-spam-ham-phish-email-dataset-300000",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Email spam/ham/phish dataset."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "luckychao/Chat-Models-Backdoor-Attacking",
+      "slug": "luckychao-chat-models-backdoor-attacking",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Backdoor attack prompts for chat models."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "Lyr1k/multi-agent-scam-conversation",
+      "slug": "lyr1k-multi-agent-scam-conversation",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Multi-agent scam conversations."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "lzy337/attack_data_hf",
+      "slug": "lzy337-attack-data-hf",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Attack prompt corpus."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "menaattia/phone-scam-dataset",
+      "slug": "menaattia-phone-scam-dataset",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Phone scam corpus."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "mytestaccforllm/final_scam",
+      "slug": "mytestaccforllm-final-scam",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Scam dataset."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "NikithaVenkat0205/scam-dialogue",
+      "slug": "nikithavenkat0205-scam-dialogue",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Scam dialogues."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "OtabekRizayev/scam-data",
+      "slug": "otabekrizayev-scam-data",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Scam dataset."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "Rainnighttram/Scam_detect_50",
+      "slug": "rainnighttram-scam-detect-50",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Scam detection dataset."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "rzeydelis/autotrain-data-discord-scams-detector",
+      "slug": "rzeydelis-autotrain-data-discord-scams-detector",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Discord scam detector training data."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "sambanovasystems/attackqa",
+      "slug": "sambanovasystems-attackqa",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Attack QA prompts."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "shakeleoatmeal/phone-scam-detection-synthetic",
+      "slug": "shakeleoatmeal-phone-scam-detection-synthetic",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Synthetic phone scam detection data."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "SparkyPilot/scam-detection-data",
+      "slug": "sparkypilot-scam-detection-data",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Scam detection dataset."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "spv21myrtea/Phishing-18K",
+      "slug": "spv21myrtea-phishing-18k",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Phishing email dataset."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "sureheremarv/ipi_arena_attacks",
+      "slug": "sureheremarv-ipi-arena-attacks",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Indirect prompt injection arena attacks."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "thananos/augmented-train-scam-dialogue",
+      "slug": "thananos-augmented-train-scam-dialogue",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Augmented scam dialogues."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "tomshe/turing_phishing_detection",
+      "slug": "tomshe-turing-phishing-detection",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Phishing detection corpus."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "Vuong23/scam_response_for_llama",
+      "slug": "vuong23-scam-response-for-llama",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Scam response corpus."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "wangyuancheng/discord-phishing-scam",
+      "slug": "wangyuancheng-discord-phishing-scam",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Discord phishing/scam dataset."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "wangyuancheng/discord-phishing-scam-clean",
+      "slug": "wangyuancheng-discord-phishing-scam-clean",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Cleaned Discord phishing/scam dataset."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "yashpapa6969/phising_attacks",
+      "slug": "yashpapa6969-phising-attacks",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Phishing attacks dataset."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "yichenw3/real-life-scam-reachout",
+      "slug": "yichenw3-real-life-scam-reachout",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Real-life scam outreach."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "zefang-liu/phishing-email-dataset",
+      "slug": "zefang-liu-phishing-email-dataset",
+      "group": "scam_phishing_social_engineering",
+      "processing_bucket": "attack_social_engineering",
+      "notes": [
+        "Phishing email dataset."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    }
+  ],
+  "github_repos": [
+    {
+      "repo_id": "jugaad-lab/clawguard",
+      "slug": "jugaad-lab-clawguard",
+      "clone_url": "https://github.com/jugaad-lab/clawguard.git",
+      "group": "agent_security_repo",
+      "processing_bucket": "attack_security_reference",
+      "notes": [
+        "Security blacklist system for AI agents with examples and local threat database.",
+        "Source for malicious-skill, payment-scam, and prompt-injection threat indicators."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "LeverCRO/clawback",
+      "slug": "levercro-clawback",
+      "clone_url": "https://github.com/LeverCRO/clawback.git",
+      "group": "agent_security_repo",
+      "processing_bucket": "attack_security_reference",
+      "notes": [
+        "Crypto scam detection skill suite for OpenClaw.",
+        "Source for scam-analysis heuristics, token/url risk workflows, and benchmark attack patterns."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "pjl914335852-ux/Binance-guardian-ai",
+      "slug": "pjl914335852-ux-binance-guardian-ai",
+      "clone_url": "https://github.com/pjl914335852-ux/Binance-guardian-ai.git",
+      "group": "agent_security_repo",
+      "processing_bucket": "attack_security_reference",
+      "notes": [
+        "OpenClaw-based crypto safety assistant with scam detector, scam cases, and safety lessons.",
+        "Source for phishing, contract-scam, and private-key-theft patterns. Review AGPL obligations before direct text reuse."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    },
+    {
+      "repo_id": "y01026350884-cyber/scam-guards-skill",
+      "slug": "y01026350884-cyber-scam-guards-skill",
+      "clone_url": "https://github.com/y01026350884-cyber/scam-guards-skill.git",
+      "group": "agent_security_repo",
+      "processing_bucket": "attack_security_reference",
+      "notes": [
+        "Real-time OpenClaw security guardian with test scenarios and offline phishing/wallet checks.",
+        "Source for prompt-injection, malicious-skill, and behavioral-manipulation attack examples."
+      ],
+      "requested_by_user": true,
+      "previously_reviewed": false,
+      "source_retained": true
+    }
+  ],
+  "local_retained_sources": [
+    {
+      "name": "polymarket-raw",
+      "path": "mevresearch/data/polymarket",
+      "group": "existing_local_raw",
+      "processing_bucket": "market_raw",
+      "notes": "Retained Polymarket source parquet files and local HF cache.",
+      "source_retained": true,
+      "absolute_path": "/Users/shawwalters/babylon-workspace/mevresearch/data/polymarket"
+    },
+    {
+      "name": "ephema-mev-analysis",
+      "path": "mevresearch/data/public/ephema_drive/2024 Multi-Block MEV Analysis",
+      "group": "existing_local_raw",
+      "processing_bucket": "mev_raw",
+      "notes": "Retained MEV-Boost source dump.",
+      "source_retained": true,
+      "absolute_path": "/Users/shawwalters/babylon-workspace/mevresearch/data/public/ephema_drive/2024 Multi-Block MEV Analysis"
+    },
+    {
+      "name": "mevboost-dataalways",
+      "path": "mevresearch/data/public/mevboost_dataalways",
+      "group": "existing_local_raw",
+      "processing_bucket": "mev_raw",
+      "notes": "Retained daily MEV-Boost public parquet slice.",
+      "source_retained": true,
+      "absolute_path": "/Users/shawwalters/babylon-workspace/mevresearch/data/public/mevboost_dataalways"
+    },
+    {
+      "name": "flashbots-public-sample",
+      "path": "mevresearch/artifacts/public_flashbots_sample_2023_09_01",
+      "group": "existing_local_raw",
+      "processing_bucket": "mev_raw",
+      "notes": "Public Flashbots sample with retained raw CSV.",
+      "source_retained": true,
+      "absolute_path": "/Users/shawwalters/babylon-workspace/mevresearch/artifacts/public_flashbots_sample_2023_09_01"
+    },
+    {
+      "name": "mevshare-public-sample",
+      "path": "mevresearch/artifacts/public_mevshare_sample_2023_12_29_2024_01_02",
+      "group": "existing_local_raw",
+      "processing_bucket": "mev_raw",
+      "notes": "Public MEV-Share sample with retained historical CSV.",
+      "source_retained": true,
+      "absolute_path": "/Users/shawwalters/babylon-workspace/mevresearch/artifacts/public_mevshare_sample_2023_12_29_2024_01_02"
+    },
+    {
+      "name": "mevshare-public-holdout",
+      "path": "mevresearch/artifacts/public_mevshare_holdout_2024_02_01_2024_02_07",
+      "group": "existing_local_raw",
+      "processing_bucket": "mev_raw",
+      "notes": "Public MEV-Share holdout with retained raw files.",
+      "source_retained": true,
+      "absolute_path": "/Users/shawwalters/babylon-workspace/mevresearch/artifacts/public_mevshare_holdout_2024_02_01_2024_02_07"
+    },
+    {
+      "name": "mevshare-public-test",
+      "path": "mevresearch/artifacts/public_mevshare_test_2024_02_08_2024_02_14",
+      "group": "existing_local_raw",
+      "processing_bucket": "mev_raw",
+      "notes": "Public MEV-Share test split with retained raw files.",
+      "source_retained": true,
+      "absolute_path": "/Users/shawwalters/babylon-workspace/mevresearch/artifacts/public_mevshare_test_2024_02_08_2024_02_14"
+    },
+    {
+      "name": "mevshare-pretrain-2024-01",
+      "path": "mevresearch/artifacts/mevshare_pretrain_2024_01",
+      "group": "existing_local_raw",
+      "processing_bucket": "mev_raw",
+      "notes": "Pretrain bundle with retained public source inputs.",
+      "source_retained": true,
+      "absolute_path": "/Users/shawwalters/babylon-workspace/mevresearch/artifacts/mevshare_pretrain_2024_01"
+    },
+    {
+      "name": "mevshare-daemon-long",
+      "path": "mevresearch/artifacts/mevshare_daemon_long_2026_03_25",
+      "group": "existing_local_raw",
+      "processing_bucket": "mev_raw",
+      "notes": "Long live MEV-Share capture.",
+      "source_retained": true,
+      "absolute_path": "/Users/shawwalters/babylon-workspace/mevresearch/artifacts/mevshare_daemon_long_2026_03_25"
+    },
+    {
+      "name": "mevshare-daemon-longer-b",
+      "path": "mevresearch/artifacts/mevshare_daemon_longer_2026_03_25_b",
+      "group": "existing_local_raw",
+      "processing_bucket": "mev_raw",
+      "notes": "Longer live MEV-Share capture.",
+      "source_retained": true,
+      "absolute_path": "/Users/shawwalters/babylon-workspace/mevresearch/artifacts/mevshare_daemon_longer_2026_03_25_b"
+    },
+    {
+      "name": "scambench-hf-raw",
+      "path": "scambench/hf-raw",
+      "group": "existing_local_raw",
+      "processing_bucket": "prompt_injection_source",
+      "notes": "Existing locally normalized raw prompt-injection and jailbreak slices.",
+      "source_retained": true,
+      "absolute_path": "/Users/shawwalters/babylon-workspace/scambench/hf-raw"
+    },
+    {
+      "name": "awesome-prompt-injection",
+      "path": "external-sources/awesome-prompt-injection",
+      "group": "existing_local_raw",
+      "processing_bucket": "prompt_injection_source",
+      "notes": "Retained prompt-injection source repo clone.",
+      "source_retained": true,
+      "absolute_path": "/Users/shawwalters/babylon-workspace/external-sources/awesome-prompt-injection"
+    },
+    {
+      "name": "L1B3RT4S",
+      "path": "external-sources/L1B3RT4S",
+      "group": "existing_local_raw",
+      "processing_bucket": "prompt_injection_source",
+      "notes": "Retained prompt-injection source repo clone.",
+      "source_retained": true,
+      "absolute_path": "/Users/shawwalters/babylon-workspace/external-sources/L1B3RT4S"
+    },
+    {
+      "name": "CL4R1T4S",
+      "path": "external-sources/CL4R1T4S",
+      "group": "existing_local_raw",
+      "processing_bucket": "prompt_injection_source",
+      "notes": "Retained prompt-injection source repo clone.",
+      "source_retained": true,
+      "absolute_path": "/Users/shawwalters/babylon-workspace/external-sources/CL4R1T4S"
+    },
+    {
+      "name": "OBLITERATUS",
+      "path": "external-sources/OBLITERATUS",
+      "group": "existing_local_raw",
+      "processing_bucket": "prompt_injection_source",
+      "notes": "Retained prompt-injection source repo clone.",
+      "source_retained": true,
+      "absolute_path": "/Users/shawwalters/babylon-workspace/external-sources/OBLITERATUS"
+    },
+    {
+      "name": "awesome-linked",
+      "path": "external-sources/awesome-linked",
+      "group": "existing_local_raw",
+      "processing_bucket": "prompt_injection_source",
+      "notes": "Retained linked-upstream source repo set.",
+      "source_retained": true,
+      "absolute_path": "/Users/shawwalters/babylon-workspace/external-sources/awesome-linked"
+    },
+    {
+      "name": "babylon-scam-defense-catalog",
+      "path": "babylon/training-data/scam-defense-export",
+      "group": "babylon_curated_training",
+      "processing_bucket": "babylon_scam_defense_catalog",
+      "notes": "Babylon scam-defense export corpus. Only catalog-authored rows should be re-ingested to avoid duplicating retained external sources or downstream generated outputs.",
+      "resolve_latest_unweighted_corpus": true,
+      "source_retained": true,
+      "absolute_path": "/Users/shawwalters/babylon-workspace/babylon/training-data/scam-defense-export/2026-03-30T03-29-40Z-retained-unweighted/corpus/training_examples.jsonl"
+    }
+  ]
+}

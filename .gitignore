@@ -1,0 +1,18 @@
+.venv/
+.venv313/
+.ruff_cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.coverage
+htmlcov/
+.DS_Store
+.claude/
+
+# Retained raw sources are workspace-local staging assets.
+source/huggingface/
+source/local-retained/
+source/github/
+
+# Hugging Face download caches can also appear inside retained sources.
+source/**/.cache/
